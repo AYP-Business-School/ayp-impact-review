@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>AYP Impact Review – Aprende y Prospera</title>
+  <meta name="description" content="Revista digital gratuita de Aprende y Prospera. Vol. 1, N° 3: cine móvil y pedagogía decolonial, IA y diseño instruccional."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="AYP Impact Review · Vol. 1, N° 3"/>
+  <meta property="og:description" content="Historias reales. Ideas que inspiran. Impacto que genera futuro. Lee la revista completa gratis."/>
+  <meta property="og:url" content="https://ayp-business-school.github.io/ayp-impact-review/"/>
+  <meta property="og:image" content="https://ayp-business-school.github.io/ayp-impact-review/og-n3.jpg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="627"/>
+  <meta name="twitter:card" content="summary_large_image"/>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -125,7 +134,7 @@
     /* Cover image rising from bottom */
     .hero-cover {
       align-self: flex-end;
-      position: relative;<img src="impact-cover.png" alt="Portada <div class="nav-brand"> Review Vol.1" style="width:100%; border-radius:6px 6px 0 0; display:block;"/>
+      position: relative;
     }
     .cover-card {
       background: var(--white);
@@ -478,31 +487,90 @@
     }
     .footer-social a:hover { color: var(--gold); }
 
-    /* ─── SUCCESS ─── */
-    .success-msg {
-      display: none; background: rgba(201,168,76,0.15);
-      border: 1px solid var(--gold); border-radius: 4px;
-      padding: 1rem; text-align: center;
-      color: var(--gold-light); font-size: 0.88rem; margin-top: 1rem;
-    }
+    /* ─── RETOQUES ─── */
+    section, header { scroll-margin-top: 64px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
+    .brand { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+    .brand-logo { width: 92px; height: 48px; overflow: hidden; position: relative; flex-shrink: 0; }
+    .brand-logo img { position: absolute; height: 68px; width: auto; max-width: none; left: -16px; top: -8px; }
+    .brand-name { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; color: var(--gold); letter-spacing: 0.02em; white-space: nowrap; }
+    .hamburger { background: none; border: 0; padding: 12px 8px; }
+    .hero { padding-bottom: 0; }
+    .hero-grid { align-items: center; }
+    .hero-cover { align-self: center; padding: 0.5rem 0 3rem; }
+    .hero-cover img { display: block; width: 86%; height: auto; margin-left: auto; border-radius: 4px; box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
+    .hero-actions { align-items: center; }
+    .hero-link { color: rgba(255,255,255,0.8); font-size: 0.9rem; text-underline-offset: 4px; padding: 0.75rem 0; }
+    .hero-link:hover { color: var(--gold); }
+    .article-card { display: flex; flex-direction: column; align-items: flex-start; border-top-color: var(--coral); }
+    .article-link { margin-top: auto; }
+    .article-card p { margin-bottom: 1.25rem; }
+    .issue-actions { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: center; align-items: center; }
+    .archive-card { display: flex; flex-direction: column; }
+    .archive-thumb { display: block; position: relative; aspect-ratio: 1076 / 1520; overflow: hidden; border-bottom: 1px solid var(--cream-dark); }
+    .archive-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+    .archive-badge { align-self: flex-start; background: var(--coral-dark); margin-bottom: 0.6rem; }
+    .issue-actions .article-link { margin-top: 0; }
+    .archive-info { flex: 1; display: flex; flex-direction: column; }
+    .archive-vol { color: #7A6120; font-weight: 600; margin-bottom: 0.4rem; letter-spacing: 0.08em; }
+    .archive-info h3 { font-family: 'Playfair Display', serif; font-size: 1.05rem; line-height: 1.3; color: var(--navy); margin-bottom: 0.4rem; }
+    .archive-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: auto; }
+    .archive-info a { color: var(--coral-dark); }
+    .archive-next { background: var(--navy); justify-content: flex-end; }
+    .archive-next .archive-info { justify-content: flex-end; }
+    .archive-next .archive-links { margin-top: 0; }
+    .archive-next .archive-vol { color: var(--gold); }
+    .archive-next h3 { color: var(--white); }
+    .archive-next p { color: rgba(255,255,255,0.7); }
+    .archive-next a { color: var(--gold-light); }
+    .expert-avatar { font-size: 1rem; }
+    .expert-info h3 { font-size: 0.9rem; font-weight: 700; color: var(--navy); }
+    .sub-form .sub-submit { display: block; text-align: center; }
+    .sub-form .sub-note { color: rgba(255,255,255,0.65); margin: 1rem 0 0; }
+    .community-card { text-align: left; display: flex; flex-direction: column; align-items: flex-start; border-bottom: 0; border-top: 3px solid var(--gold); }
+    .community-card a { margin-top: auto; padding-top: 1rem; color: var(--coral-dark); }
+    .faq-item.open .faq-a { max-height: 600px; }
+    .faq-a a { color: var(--coral-dark); overflow-wrap: anywhere; }
+    .stat-box { min-width: 0; }
+    .stat-num { font-size: clamp(1.35rem, 2.6vw, 2rem); line-height: 1.3; }
+    .footer-grid { grid-template-columns: 1.6fr 1fr 1fr 1.6fr; }
+    .footer-brand p, .footer-col ul a, .footer-bottom, .footer-social a { color: rgba(255,255,255,0.68); }
+    .footer-col ul a { overflow-wrap: anywhere; }
 
     /* ─── RESPONSIVE ─── */
     @media (max-width: 900px) {
-      .hero-grid { grid-template-columns: 1fr; }
-      .hero-cover { display: none; }
-      .principles-inner { grid-template-columns: 1fr; gap: 1.5rem; }
-      .issue-grid { grid-template-columns: 1fr; }
-      .sub-grid { grid-template-columns: 1fr; gap: 2rem; }
-      .community-grid { grid-template-columns: 1fr; }
-      .experts-intro { grid-template-columns: 1fr; }
-      .about-grid { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr 1fr; }
-      .nav-links { display: none; }
+      section { padding: 3.5rem 1.25rem; }
+      nav { padding: 0 1.25rem; }
+      .hero { padding: 2rem 1.25rem 0; }
+      .hero-grid, .principles-inner, .issue-grid, .sub-grid, .experts-intro, .about-grid { grid-template-columns: minmax(0, 1fr); }
+      .hero-grid { gap: 0; }
+      .hero-text { padding-bottom: 2rem; }
+      .hero-cover { padding-bottom: 2.5rem; }
+      .hero-cover img { width: min(72%, 300px); margin: 0 auto; }
+      .masthead-meta { flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+      .principles-inner { gap: 1.5rem; }
+      .sub-grid, .experts-intro, .about-grid { gap: 2.5rem; }
+      .community-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
       .hamburger { display: flex; }
+      .nav-links { display: none; }
+      .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: var(--navy); padding: 1rem 1.25rem 1.5rem; gap: 0.25rem; border-top: 1px solid rgba(201,168,76,0.2); box-shadow: 0 16px 30px rgba(0,0,0,0.3); }
+      .nav-links.open a { display: block; padding: 0.75rem 0.5rem !important; font-size: 1rem; }
+      .nav-links.open .nav-cta { text-align: center; margin-top: 0.5rem; }
     }
     @media (max-width: 600px) {
-      .footer-grid { grid-template-columns: 1fr; }
-      .about-stats { grid-template-columns: 1fr 1fr; }
+      .archive-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+      .archive-card { flex-direction: row; }
+      .archive-thumb { width: 38%; flex-shrink: 0; align-self: flex-start; border-bottom: 0; }
+      .archive-info { padding: 1rem; min-width: 0; }
+      .community-grid, .footer-grid { grid-template-columns: minmax(0, 1fr); }
+      .about-stats { gap: 1rem; }
+      .stat-box { padding: 1.1rem; }
+      .experts-cta-box { padding: 2rem 1.5rem; }
+      .sub-form { padding: 1.75rem 1.25rem; }
+      .hero-actions a:not(.hero-link) { width: 100%; justify-content: center; text-align: center; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; gap: 1rem; }
+      .footer-social { flex-wrap: wrap; }
     }
     @media (prefers-reduced-motion: reduce) {
       * { transition: none !important; }
@@ -513,12 +581,11 @@
 
 <!-- ── NAV ── -->
 <nav>
-<div class="nav-brand" style="display:flex; align-items:center; gap:0.6rem; padding-top:14px;">
-    <img src="logoir.png" alt="Aprende y Prospera" 
-         style="height:80px; width:auto; object-fit:contain;"/>
-    <span style="font-family:'Playfair Display', serif; font-size:1.2rem; color:#C9A84C; font-weight:700; letter-spacing:0.03em; line-height:1;">Impact Review</span>
-</div>
-  <ul class="nav-links">
+  <a class="brand" href="#inicio" aria-label="AYP Impact Review, inicio">
+    <span class="brand-logo"><img src="logoir.png" alt=""/></span>
+    <span class="brand-name">Impact Review</span>
+  </a>
+  <ul class="nav-links" id="menu">
     <li><a href="#edicion">Edición Actual</a></li>
     <li><a href="#archivo">Archivo</a></li>
     <li><a href="#expertos">Expertos</a></li>
@@ -527,13 +594,13 @@
     <li><a href="#faq">FAQ</a></li>
     <li><a href="#suscripcion" class="nav-cta">Suscribirse</a></li>
   </ul>
-  <div class="hamburger" onclick="toggleMenu()">
+  <button class="hamburger" type="button" aria-label="Abrir menú" aria-controls="menu" aria-expanded="false" onclick="toggleMenu()">
     <span></span><span></span><span></span>
-  </div>
+  </button>
 </nav>
 
 <!-- ── HERO ── -->
-<header class="hero">
+<header class="hero" id="inicio">
   <div class="hero-inner">
     <hr class="masthead-rule"/>
     <div class="masthead-meta">
@@ -547,14 +614,15 @@
         <h1>Conocimiento<br/>que <em>transforma</em><br/>en acción</h1>
         <p class="hero-tagline">La revista digital de educación práctica para profesionales y emprendedores latinoamericanos. Cada artículo es el registro vivo de aprendizajes con expertos reales.</p>
         <div class="hero-actions">
-          <a href="AYP_Impact_Review_N3.pdf" class="btn-primary">📥 Descargar Edición Actual</a>
-          <a href="#suscripcion" class="btn-secondary">Suscribirse gratis →</a>
+          <a href="AYP_Impact_Review_N3.pdf" class="btn-primary">Descargar Edición Actual</a>
+          <a href="lector-n3.html" class="btn-secondary">Leer en línea</a>
+          <a href="#suscripcion" class="hero-link">Suscribirse gratis →</a>
         </div>
       </div>
       <div class="hero-cover">
        <img src="portada-vol1-n3.jpg"
      alt="Portada AYP Impact Review Vol. 1, N° 3 – Cine Móvil y Pedagogía Decolonial, IA y Diseño Instruccional"
-     style="width:75%; border-radius:6px; box-shadow: 0 -24px 60px rgba(0,0,0,0.5); display:block;"/>
+     width="1076" height="1520"/>
       </div>
     </div>
   </div>
@@ -595,27 +663,27 @@
     <p class="section-sub">Historias reales. Ideas que inspiran. Impacto que genera futuro. Tres trabajos sobre pantallas que forman comunidad.</p>
     <div class="issue-grid">
       <div class="article-card">
-        <div class="article-tag">🎬 Cultura y Comunidad</div>
+        <div class="article-tag">Cultura y Comunidad</div>
         <h3>Cine Móvil, Pedagogía Decolonial y Desarrollo Sociocultural Comunitario</h3>
         <p>Un marco teórico para entender el cine móvil como dispositivo sociocultural, y no como simple técnica de exhibición. Colaboración especial de Ibrain Ramos Marín y Ariel Rodríguez Gómez.</p>
         <a href="AYP_Impact_Review_N3.pdf#page=5" class="article-link">Leer artículo →</a>
       </div>
       <div class="article-card">
-        <div class="article-tag">🤖 IA y Educación</div>
+        <div class="article-tag">IA y Educación</div>
         <h3>IA y Recursos Digitales para el Diseño Instruccional</h3>
         <p>Cómo crear videos pedagógicos con apoyo de la IA y pasar del concepto al prototipo con el modelo SAM. Con Verónica Rodríguez y María Liz Martínez Insfrán.</p>
         <a href="AYP_Impact_Review_N3.pdf#page=10" class="article-link">Leer artículo →</a>
       </div>
       <div class="article-card">
-        <div class="article-tag">📽️ Investigación</div>
+        <div class="article-tag">Investigación</div>
         <h3>El Cine Móvil como Dispositivo Pedagógico y Descolonizador</h3>
         <p>Una estrategia interactiva y participativa para La Pedrera, comunidad rural de Bayamo, Cuba. Colaboración especial de Ibrain Ramos Marín y Ariel Rodríguez Gómez.</p>
         <a href="AYP_Impact_Review_N3.pdf#page=15" class="article-link">Leer artículo →</a>
       </div>
     </div>
-    <div style="margin-top:2.5rem; text-align:center;">
-      <a href="AYP_Impact_Review_N3.pdf" class="btn-primary">📥 Descargar PDF Completo — Gratis</a>
-      <div><a href="lector-n3.html" class="article-link">Leer la revista en línea →</a></div>
+    <div class="issue-actions">
+      <a href="AYP_Impact_Review_N3.pdf" class="btn-primary">Descargar PDF Completo — Gratis</a>
+      <a href="lector-n3.html" class="article-link">Leer la revista en línea →</a>
     </div>
   </div>
 </section>
@@ -632,56 +700,43 @@
 <section id="archivo">
   <div class="section-inner">
     <p class="section-label">Biblioteca de Ediciones</p>
-    <h2 class="section-heading">Números Anteriores</h2>
+    <h2 class="section-heading">Todas las Ediciones</h2>
     <p class="section-sub">Todo nuestro archivo disponible para descarga gratuita. Conocimiento que no caduca.</p>
     <div class="archive-grid">
       <div class="archive-card">
-        <div class="archive-cover">
-          <div class="archive-vol">Vol. 1 · N°3 · 4° Trim 2026</div>
-          <div class="archive-title">Cine Móvil, Pedagogía Decolonial e IA Educativa</div>
+        <a class="archive-thumb" href="AYP_Impact_Review_N3.pdf"><img src="mini-n3.jpg" alt="Portada Vol. 1 · N°3 · 4° Trim 2026" loading="lazy"/></a>
+        <div class="archive-info">
           <span class="archive-badge">Edición Actual</span>
-        </div>
-        <div class="archive-info">
-          <h4>Pantallas que forman comunidad</h4>
-          <p>3 artículos · 21 páginas · PDF</p>
-          <a href="AYP_Impact_Review_N3.pdf">Descargar →</a>
+          <div class="archive-vol">Vol. 1 · N°3 · 4° Trim 2026</div>
+          <h3>Cine Móvil, Pedagogía Decolonial e IA Educativa</h3>
+          <p>3 artículos · 21 páginas</p>
+          <div class="archive-links"><a href="AYP_Impact_Review_N3.pdf">Descargar PDF</a><a href="lector-n3.html">Leer en línea</a></div>
         </div>
       </div>
       <div class="archive-card">
-        <div class="archive-cover">
+        <a class="archive-thumb" href="AYP_Impact_Review_N2.pdf"><img src="mini-n2.jpg" alt="Portada Vol. 1 · N°2 · 2° Sem 2026" loading="lazy"/></a>
+        <div class="archive-info">
           <div class="archive-vol">Vol. 1 · N°2 · 2° Sem 2026</div>
-          <div class="archive-title">Capacitación, IA en Salud, Marketing y Gestión</div>
-        </div>
-        <div class="archive-info">
-          <h4>Historias reales, ideas que inspiran</h4>
-          <p>4 artículos · 26 páginas · PDF</p>
-          <a href="AYP_Impact_Review_N2.pdf">Descargar →</a>
+          <h3>Capacitación, IA en Salud, Marketing y Gestión</h3>
+          <p>4 artículos · 26 páginas</p>
+          <div class="archive-links"><a href="AYP_Impact_Review_N2.pdf">Descargar PDF</a><a href="lector-n2.html">Leer en línea</a></div>
         </div>
       </div>
       <div class="archive-card">
-        <div class="archive-cover">
-          <div class="archive-vol">Vol. 1 · N°1 · 2026</div>
-          <div class="archive-title">Talento, IA y Finanzas</div>
-        </div>
+        <a class="archive-thumb" href="Impact-Review-1.pdf"><img src="mini-n1.jpg" alt="Portada Vol. 1 · N°1 · 2026" loading="lazy"/></a>
         <div class="archive-info">
-          <h4>El futuro del profesional latinoamericano</h4>
-          <p>3 artículos · 28 páginas · PDF</p>
-          <a href="Impact-Review-1.pdf">Descargar →</a>
+          <div class="archive-vol">Vol. 1 · N°1 · 2026</div>
+          <h3>Talento, IA y Finanzas</h3>
+          <p>3 artículos · 21 páginas</p>
+          <div class="archive-links"><a href="Impact-Review-1.pdf">Descargar PDF</a></div>
         </div>
       </div>
-      <!-- Placeholder for future issues -->
-      <div class="archive-card" style="opacity:0.45;">
-        <div class="archive-cover" style="background:#1a2a3a; display:flex; align-items:center; justify-content:center;">
-          <div style="text-align:center;">
-            <div style="font-size:2rem; margin-bottom:0.5rem;">📖</div>
-            <div style="font-size:0.75rem; color:rgba(255,255,255,0.4); letter-spacing:0.1em; text-transform:uppercase;">Próxima Edición</div>
-            <div style="font-size:0.65rem; color:rgba(201,168,76,0.5); margin-top:0.3rem;">Marzo de 2027</div>
-          </div>
-        </div>
+      <div class="archive-card archive-next">
         <div class="archive-info">
-          <h4>Próximamente</h4>
-          <p>¡Suscríbete para ser el primero en recibirla!</p>
-          <a href="#suscripcion">Notificarme →</a>
+          <div class="archive-vol">Próxima edición · Marzo de 2027</div>
+          <h3>Emprendimiento ágil con impacto sostenible, agilidad e IA</h3>
+          <p>Suscríbete para recibir el aviso cuando se publique.</p>
+          <div class="archive-links"><a href="#suscripcion">Avisarme</a></div>
         </div>
       </div>
     </div>
@@ -698,28 +753,36 @@
         <p class="section-sub" style="margin-bottom:2rem;">Cada artículo nace de una sesión con profesionales que viven lo que enseñan. No hay consejos sin trayectoria que los respalde.</p>
         <div class="expert-cards">
           <div class="expert-card">
-            <div class="expert-avatar">A</div>
+            <div class="expert-avatar" aria-hidden="true">IR</div>
             <div class="expert-info">
-              <h4>Experto en Migración Profesional</h4>
-              <p>Más de 12 años conectando talento latino con empresas en EE.UU.</p>
+              <h3>Ibrain Ramos Marín</h3>
+              <p>Director del Centro Provincial del Cine en Granma · Cuba</p>
             </div>
-            <span class="expert-tag">Vol. 1</span>
+            <span class="expert-tag">N° 3</span>
           </div>
           <div class="expert-card">
-            <div class="expert-avatar">M</div>
+            <div class="expert-avatar" aria-hidden="true">AR</div>
             <div class="expert-info">
-              <h4>Especialista en IA Aplicada</h4>
-              <p>Implementación de IA en PyMEs latinoamericanas desde 2019.</p>
+              <h3>Ariel Rodríguez Gómez</h3>
+              <p>Doctor en Ciencias Sociológicas · Centro Provincial de Superación para la Cultura, Granma · Cuba</p>
             </div>
-            <span class="expert-tag">Vol. 1</span>
+            <span class="expert-tag">N° 3</span>
           </div>
           <div class="expert-card">
-            <div class="expert-avatar">C</div>
+            <div class="expert-avatar" aria-hidden="true">VR</div>
             <div class="expert-info">
-              <h4>Consultora Financiera para Startups</h4>
-              <p>Ha asesorado a más de 80 emprendedores en Latinoamérica.</p>
+              <h3>Verónica Rodríguez</h3>
+              <p>Docente universitaria y diseñadora instruccional · Venezuela</p>
             </div>
-            <span class="expert-tag">Vol. 1</span>
+            <span class="expert-tag">N° 3</span>
+          </div>
+          <div class="expert-card">
+            <div class="expert-avatar" aria-hidden="true">MM</div>
+            <div class="expert-info">
+              <h3>María Liz Martínez Insfrán</h3>
+              <p>Jefa de Innovación Educativa del MEC · Paraguay</p>
+            </div>
+            <span class="expert-tag">N° 3</span>
           </div>
         </div>
       </div>
@@ -727,7 +790,7 @@
         <h3>¿Eres experto en tu campo?</h3>
         <p>La revista AYP Impact Review busca profesionales latinos con experiencia real que quieran compartir su conocimiento con una comunidad en crecimiento.</p>
         <p style="margin-bottom:1.5rem; color:rgba(255,255,255,0.6); font-size:0.88rem;">Publicamos de forma trimestral. El proceso es sencillo: una sesión, un artículo, un impacto.</p>
-        <a href="mailto:info@aprendeyprospera.org" class="btn-primary">Quiero ser expositor →</a>
+        <a href="mailto:investigacion@aprendeyprospera.org?cc=rcelaya@aprendeyprospera.org&amp;subject=Quiero%20ser%20expositor%20en%20AYP%20Impact%20Review" class="btn-primary">Quiero ser expositor →</a>
       </div>
     </div>
   </div>
@@ -742,50 +805,17 @@
         <h2 class="section-heading">Recibe cada edición<br/>en tu bandeja</h2>
         <p class="section-sub">Sin costo. Sin spam. Solo conocimiento aplicado cuatro veces al año directamente para ti.</p>
         <ul class="sub-benefits">
-          <li><span class="sub-icon">📥</span><div><strong style="color:var(--white);">PDF de descarga inmediata</strong><br/>Cada edición en formato profesional listo para leer y compartir.</div></li>
-          <li><span class="sub-icon">🔔</span><div><strong style="color:var(--white);">Notificación anticipada</strong><br/>Sé el primero en saber cuándo sale la nueva edición.</div></li>
-          <li><span class="sub-icon">🎙️</span><div><strong style="color:var(--white);">Acceso a sesiones en vivo</strong><br/>Invitaciones exclusivas a sesiones con los expertos de cada número.</div></li>
-          <li><span class="sub-icon">🤝</span><div><strong style="color:var(--white);">Comunidad Aprende y Prospera</strong><br/>Acceso a la red de profesionales y emprendedores de la comunidad.</div></li>
+          <li><div><strong style="color:var(--white);">PDF de descarga inmediata</strong><br/>Cada edición en formato profesional listo para leer y compartir.</div></li>
+          <li><div><strong style="color:var(--white);">Notificación anticipada</strong><br/>Sé el primero en saber cuándo sale la nueva edición.</div></li>
+          <li><div><strong style="color:var(--white);">Acceso a sesiones en vivo</strong><br/>Invitaciones exclusivas a sesiones con los expertos de cada número.</div></li>
+          <li><div><strong style="color:var(--white);">Comunidad Aprende y Prospera</strong><br/>Acceso a la red de profesionales y emprendedores de la comunidad.</div></li>
         </ul>
       </div>
       <div class="sub-form">
         <h3>Únete ahora</h3>
-        <p>Es gratis y siempre lo será. Puedes darte de baja cuando quieras.</p>
-        <div class="form-group">
-          <label>Nombre</label>
-          <input type="text" id="sub-name" placeholder="Tu nombre" />
-        </div>
-        <div class="form-group">
-          <label>Correo Electrónico</label>
-          <input type="email" id="sub-email" placeholder="info@aprendeyprospera.org" />
-        </div>
-        <div class="form-group">
-          <label>País</label>
-          <select id="sub-country">
-            <option value="">Selecciona tu país</option>
-            <option>México</option><option>Colombia</option><option>Argentina</option>
-            <option>Chile</option><option>Perú</option><option>Venezuela</option>
-            <option>Ecuador</option><option>Guatemala</option><option>Cuba</option>
-            <option>Bolivia</option><option>República Dominicana</option>
-            <option>Honduras</option><option>Paraguay</option><option>El Salvador</option>
-            <option>Nicaragua</option><option>Costa Rica</option><option>Panamá</option>
-            <option>Uruguay</option><option>Estados Unidos</option><option>Otro</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label>Perfil</label>
-          <select id="sub-profile">
-            <option value="">¿Cómo te describes?</option>
-            <option>Emprendedor/a en etapa temprana</option>
-            <option>Dueño/a de negocio establecido</option>
-            <option>Profesional en relación de dependencia</option>
-            <option>Estudiante universitario/a</option>
-            <option>Freelancer / Consultor/a independiente</option>
-          </select>
-        </div>
-        <button class="sub-submit" onclick="handleSubscribe()">Suscribirme gratis →</button>
-        <div class="success-msg" id="success-msg">✅ ¡Listo! Te enviaremos la próxima edición directamente a tu correo.</div>
-        <p class="sub-note">Al suscribirte aceptas recibir la revista y comunicaciones de Aprende y Prospera. Sin spam, sin venta de datos.</p>
+        <p>Es gratis y siempre lo será. Completa el formulario de Aprende y Prospera y te avisaremos de cada nueva edición.</p>
+        <a class="btn-primary sub-submit" href="https://8664065e.sibforms.com/serve/MUIFAKSFh9o9mRnR3yELMc2qykSKq_gzWDTWXiDLhjth4D7y-1P6YwcR5sXWdLPED7hBjwd-ot3IagC7DMCCv9JtHUNi7vZnzjZFE_nSTsvOWiqr9WHSG_E7cokD_O816F6woPP9PpZ4D_xyeD_hyceP5nZ79t3wCUG-Vi-1oGiHTNOrFto3w_pQzmaP86LMcNl0SOB5ga0g0Q3P_A==" target="_blank" rel="noopener">Suscribirme gratis →</a>
+        <p class="sub-note">Se abre en una pestaña nueva. Al suscribirte aceptas recibir la revista y comunicaciones de Aprende y Prospera. Puedes darte de baja cuando quieras.</p>
       </div>
     </div>
   </div>
@@ -799,40 +829,34 @@
     <p class="section-sub">La Impact Review es una puerta de entrada a un ecosistema de aprendizaje continuo. Elige cómo quieres seguir creciendo.</p>
     <div class="community-grid">
       <div class="community-card">
-        <div class="community-icon">🎙️</div>
         <h3>Sesiones con Expertos</h3>
         <p>Asiste en vivo a nuestros FOROS VIRTUALES y aprende de expertos internacionales. Haz preguntas directas a quienes tienen la experiencia.</p>
-        <a href="#">Ver próximas sesiones →</a>
+        <a href="mailto:info@aprendeyprospera.org?subject=Sesiones%20con%20expertos">Preguntar por las próximas sesiones →</a>
       </div>
       <div class="community-card">
-        <div class="community-icon">💬</div>
         <h3>Red de Miembros</h3>
         <p>Conecta con otros emprendedores y profesionales en Estados Unidos y Latinoamérica. Comparte retos, busca colaboradores y encuentra mentores.</p>
-        <a href="#">Unirme a la red →</a>
+        <a href="mailto:info@aprendeyprospera.org?subject=Red%20de%20miembros">Unirme a la red →</a>
       </div>
       <div class="community-card">
-        <div class="community-icon">📚</div>
         <h3>Club de Speakers</h3>
         <p>Comparte con otros expertos de diversas partes del mundo y súmate a oportunidades como conferencista en eventos virtuales y presenciales en América Latina y Estados Unidos.</p>
-        <a href="#">Unirme al club →</a>
+        <a href="mailto:info@aprendeyprospera.org?subject=Club%20de%20Speakers">Unirme al club →</a>
       </div>
       <div class="community-card">
-        <div class="community-icon">🏆</div>
         <h3>Conviértete en patrocinador</h3>
         <p>Sé parte del cambio y contribuye a las diversas iniciativas de nuestra comunidad haciendo una donación o convirtiéndote en patrocinador de un estudiante. Juntos podemos transformar la vida de las personas y de sus comunidades.</p>
-        <a href="#">Quiero contribuir →</a>
+        <a href="https://www.paypal.com/ncp/payment/AY6MTS8NQ4TKE" target="_blank" rel="noopener">Quiero contribuir →</a>
       </div>
        <div class="community-card">
-        <div class="community-icon">📚</div>
         <h3>Banco de Talento</h3>
         <p>Conoce el talento de nuestros graduados y ábreles la puerta a una oportunidad laboral. Si eres parte de una empresa u organización, conecta con profesionales preparados para generar impacto.</p>
-        <a href="#">Comparte oportunidades →</a>
+        <a href="https://bancodetalento-ayp.softr.app/empresas" target="_blank" rel="noopener">Comparte oportunidades →</a>
       </div>
       <div class="community-card">
-        <div class="community-icon">🎓</div>
         <h3>AYP Business School</h3>
-        <p>La revista es el portal escrito de un ecosistema de formación más amplio que enfocado en la educación y el empoderamiento para el empleo y el emprendimiento. Descubre los programas educativos de Aprende y Prospera.</p>
-        <a href="#">Conocer programas →</a>
+        <p>La revista es el portal escrito de un ecosistema de formación más amplio, enfocado en la educación y el empoderamiento para el empleo y el emprendimiento. Descubre los programas educativos de Aprende y Prospera.</p>
+        <a href="https://aprendeyprospera.org" target="_blank" rel="noopener">Conocer programas →</a>
       </div>
     </div>
   </div>
@@ -845,42 +869,42 @@
     <h2 class="section-heading">Todo lo que necesitas saber</h2>
     <div class="faq-list">
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           ¿Tiene algún costo la revista?
           <span class="faq-arrow">▾</span>
         </button>
-        <div class="faq-a">No. La Impact Review es completamente gratuita. Solo necesitas suscribirte con tu correo electrónico para recibir cada edición en formato PDF directamente en tu bandeja de entrada.</div>
+        <div class="faq-a">No. La Impact Review es completamente gratuita. Puedes leerla en línea o descargar el PDF sin registrarte, y suscribirte con tu correo electrónico para enterarte de cada nueva edición.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           ¿Con qué frecuencia se publica?
           <span class="faq-arrow">▾</span>
         </button>
         <div class="faq-a">La revista es trimestral — publicamos cuatro ediciones al año. Esto nos permite preparar contenido de alta calidad, con sesiones en profundidad con expertos reales y un proceso editorial riguroso.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           ¿Puedo compartir la revista con mi equipo o comunidad?
           <span class="faq-arrow">▾</span>
         </button>
         <div class="faq-a">¡Por favor hazlo! La revista está diseñada para compartirse. Puedes distribuir el PDF libremente dentro de tu organización, con tu equipo o tu red profesional. Solo pedimos que respetes la autoría y no la uses con fines comerciales sin autorización.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           ¿Cómo puedo proponer un tema o ser expositor?
           <span class="faq-arrow">▾</span>
         </button>
-        <div class="faq-a">Si tienes experiencia en un área relevante para emprendedores y profesionales latinos alrededor del mundo, puedes postularte como expositor. Escríbenos a investigacion@aprendeyprospera.com con una breve descripción de tu perfil y el tema que abordarías.</div>
+        <div class="faq-a">Si tienes experiencia en un área relevante para emprendedores y profesionales latinos alrededor del mundo, puedes postularte como expositor. Escríbenos a <a href="mailto:investigacion@aprendeyprospera.org?cc=rcelaya@aprendeyprospera.org">investigacion@aprendeyprospera.org</a>, con copia al director (<a href="mailto:rcelaya@aprendeyprospera.org">rcelaya@aprendeyprospera.org</a>), con una breve descripción de tu perfil y el tema que abordarías.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           ¿Puedo leer ediciones anteriores?
           <span class="faq-arrow">▾</span>
         </button>
         <div class="faq-a">Sí. Todas las ediciones publicadas están disponibles en nuestra sección de Archivo para descarga gratuita. No necesitas registrarte para acceder a números anteriores, aunque te recomendamos suscribirte para no perderte los próximos.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" onclick="toggleFaq(this)">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
           ¿Tienen presencia en redes sociales?
           <span class="faq-arrow">▾</span>
         </button>
@@ -961,7 +985,8 @@
       <div class="footer-col">
         <h4>Contacto</h4>
         <ul>
-          <li><a href="mailto:investigación@aprendeyprospera.org">investigacion@aprendeyprospera.org</a></li>
+          <li><a href="mailto:investigacion@aprendeyprospera.org">investigacion@aprendeyprospera.org</a></li>
+          <li><a href="mailto:rcelaya@aprendeyprospera.org">Director: rcelaya@aprendeyprospera.org</a></li>
           <li><a href="#expertos">Ser Expositor</a></li>
           <li><a href="#faq">Preguntas Frecuentes</a></li>
           <li><a href="#">Política de Privacidad</a></li>
@@ -971,9 +996,9 @@
     <div class="footer-bottom">
       <span>© 2026 Aprende y Prospera · AYP Business School · Todos los derechos reservados</span>
       <div class="footer-social">
-        <a href="https://www.linkedin.com/company/aprende-y-prospera-latam">LinkedIn/</a>
+        <a href="https://www.linkedin.com/company/aprende-y-prospera-latam">LinkedIn</a>
         <a href="https://www.instagram.com/aprendeyprospera.latam/">Instagram</a>
-        <a href="https://www.facebook.com/Aprende.y.Prospera.Latinoamerica/">Facebook/</a>
+        <a href="https://www.facebook.com/Aprende.y.Prospera.Latinoamerica/">Facebook</a>
         <a href="https://www.youtube.com/@aprendeyprosperalatam3778">YouTube</a>
       </div>
     </div>
@@ -981,41 +1006,22 @@
 </footer>
 
 <script>
-  // Mobile menu toggle
-  function toggleMenu() {
-    const links = document.querySelector('.nav-links');
-    if (links.style.display === 'flex') {
-      links.style.display = 'none';
-    } else {
-      links.style.cssText = 'display:flex; flex-direction:column; position:absolute; top:64px; left:0; right:0; background:var(--navy); padding:1rem 2rem; gap:0.25rem; border-top:1px solid rgba(201,168,76,0.2);';
-    }
+  // Menú móvil
+  const menu = document.getElementById('menu');
+  const burger = document.querySelector('.hamburger');
+  function toggleMenu(force) {
+    const open = menu.classList.toggle('open', force);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
   }
+  menu.addEventListener('click', e => { if (e.target.closest('a')) toggleMenu(false); });
 
   // FAQ accordion
   function toggleFaq(btn) {
     const item = btn.closest('.faq-item');
     const isOpen = item.classList.contains('open');
-    document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
-    if (!isOpen) item.classList.add('open');
-  }
-
-  // Subscription
-  function handleSubscribe() {
-    const name = document.getElementById('sub-name').value.trim();
-    const email = document.getElementById('sub-email').value.trim();
-    if (!name || !email) {
-      alert('Por favor completa tu nombre y correo electrónico para suscribirte.');
-      return;
-    }
-    if (!email.includes('@')) {
-      alert('Por favor ingresa un correo electrónico válido.');
-      return;
-    }
-    const msg = document.getElementById('success-msg');
-    msg.style.display = 'block';
-    document.querySelector('.sub-submit').disabled = true;
-    document.querySelector('.sub-submit').textContent = '¡Suscrito! ✓';
-    document.querySelector('.sub-submit').style.background = '#2D6A4F';
+    document.querySelectorAll('.faq-item.open').forEach(el => { el.classList.remove('open'); el.querySelector('.faq-q').setAttribute('aria-expanded', 'false'); });
+    if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
   }
 
   // Smooth nav highlight on scroll
