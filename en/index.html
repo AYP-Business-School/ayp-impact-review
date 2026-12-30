@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AYP Impact Review – Aprende y Prospera</title>
+  <meta name="description" content="Free digital magazine by Aprende y Prospera. Vol. 1, No. 3: mobile cinema and decolonial pedagogy, AI and instructional design."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="AYP Impact Review · Vol. 1, No. 3"/>
+  <meta property="og:description" content="Real stories. Ideas that inspire. Impact that shapes the future. Read the full magazine for free."/>
+  <meta property="og:url" content="https://ayp-business-school.github.io/ayp-impact-review/en/"/>
+  <meta property="og:image" content="https://ayp-business-school.github.io/ayp-impact-review/en/og-n3.jpg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="627"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <link rel="alternate" hreflang="es" href="https://ayp-business-school.github.io/ayp-impact-review/"/>
+  <link rel="alternate" hreflang="en" href="https://ayp-business-school.github.io/ayp-impact-review/en/"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0B1F3A;
+      --navy-mid: #152E52;
+      --gold: #C9A84C;
+      --gold-light: #E8C96A;
+      --cream: #F7F4EE;
+      --cream-dark: #EDE9E0;
+      --charcoal: #2D3748;
+      --coral: #E8714A;
+      --coral-dark: #C85A35;
+      --text-muted: #6B7280;
+      --white: #FFFFFF;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--charcoal); line-height: 1.6; }
+
+    /* ─── NAV ─── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--navy);
+      border-bottom: 2px solid var(--gold);
+      padding: 0 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .nav-brand {
+      display: flex; flex-direction: column; line-height: 1.1;
+    }
+    .nav-brand .eyebrow {
+      font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--gold); font-family: 'Inter', sans-serif; font-weight: 500;
+    }
+    .nav-brand .title {
+      font-family: 'Playfair Display', serif; font-size: 1.1rem;
+      color: var(--white); font-weight: 700;
+    }
+    .nav-links { display: flex; gap: 0; list-style: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.75); text-decoration: none;
+      font-size: 0.82rem; font-weight: 500; letter-spacing: 0.04em;
+      padding: 0.4rem 0.9rem; border-radius: 4px;
+      transition: color 0.2s, background 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); background: rgba(255,255,255,0.06); }
+    .nav-cta {
+      background: var(--coral); color: var(--white) !important;
+      border-radius: 4px; padding: 0.4rem 1rem !important;
+      font-weight: 600 !important; transition: background 0.2s !important;
+    }
+    .nav-cta:hover { background: var(--coral-dark) !important; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--white); border-radius: 2px; }
+
+    /* ─── MASTHEAD HERO ─── */
+    .hero {
+      background: var(--navy);
+      padding: 3.5rem 2rem 0;
+      overflow: hidden;
+    }
+    .masthead-rule {
+      border: none; border-top: 1px solid rgba(201,168,76,0.4);
+      margin-bottom: 1.5rem;
+    }
+    .masthead-meta {
+      display: flex; justify-content: space-between; align-items: baseline;
+      font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 1rem;
+    }
+    .hero-inner {
+      max-width: 1100px; margin: 0 auto;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 380px;
+      gap: 4rem; align-items: end;
+      padding-bottom: 0;
+    }
+    .hero-text { padding-bottom: 3rem; }
+    .hero-eyebrow {
+      font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold); font-weight: 500; margin-bottom: 1rem;
+      display: flex; align-items: center; gap: 0.75rem;
+    }
+    .hero-eyebrow::before {
+      content: ''; display: block; width: 28px; height: 1px; background: var(--gold);
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 4vw, 3.6rem);
+      color: var(--white); line-height: 1.1; font-weight: 900;
+      margin-bottom: 0.5rem;
+    }
+    .hero h1 em { font-style: italic; color: var(--gold-light); }
+    .hero-tagline {
+      font-size: 1.05rem; color: rgba(255,255,255,0.65);
+      margin: 1.2rem 0 2rem; max-width: 480px; line-height: 1.7;
+    }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--coral); color: var(--white);
+      padding: 0.75rem 1.8rem; border-radius: 4px;
+      font-weight: 600; font-size: 0.9rem; text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+    .btn-primary:hover { background: var(--coral-dark); transform: translateY(-1px); }
+    .btn-secondary {
+      border: 1px solid rgba(201,168,76,0.6); color: var(--gold);
+      padding: 0.75rem 1.8rem; border-radius: 4px;
+      font-weight: 500; font-size: 0.9rem; text-decoration: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--gold); background: rgba(201,168,76,0.08); }
+
+    /* Cover image rising from bottom */
+    .hero-cover {
+      align-self: flex-end;
+      position: relative;
+    }
+    .cover-card {
+      background: var(--white);
+      box-shadow: 0 -24px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(201,168,76,0.3);
+      border-radius: 6px 6px 0 0;
+      overflow: hidden;
+      aspect-ratio: 3/4;
+      display: flex; flex-direction: column;
+    }
+    .cover-top {
+      background: var(--navy-mid);
+      padding: 1.5rem;
+      flex: 1;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .cover-vol {
+      font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--gold); border-bottom: 1px solid rgba(201,168,76,0.3);
+      padding-bottom: 0.75rem; margin-bottom: 1rem;
+    }
+    .cover-title-main {
+      font-family: 'Playfair Display', serif; font-size: 1.5rem;
+      color: var(--white); font-weight: 900; line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+    .cover-subtitle { font-size: 0.75rem; color: var(--gold-light); letter-spacing: 0.06em; }
+    .cover-topics { list-style: none; }
+    .cover-topics li {
+      font-size: 0.72rem; color: rgba(255,255,255,0.65);
+      padding: 0.3rem 0; border-top: 1px solid rgba(255,255,255,0.08);
+      display: flex; align-items: center; gap: 0.5rem;
+    }
+    .cover-topics li::before { content: '›'; color: var(--coral); font-size: 0.9rem; }
+    .cover-bottom {
+      background: var(--gold);
+      padding: 0.75rem 1.5rem;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .cover-bottom span { font-size: 0.7rem; font-weight: 600; color: var(--navy); letter-spacing: 0.05em; }
+
+    /* ─── PRINCIPLES STRIP ─── */
+    .principles {
+      background: var(--cream-dark);
+      border-top: 3px solid var(--gold);
+      padding: 2.5rem 2rem;
+    }
+    .principles-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem;
+    }
+    .principle {
+      display: flex; gap: 1rem; align-items: flex-start;
+    }
+    .principle-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem; font-weight: 900; color: var(--gold);
+      line-height: 1; flex-shrink: 0; opacity: 0.5;
+    }
+    .principle-body h3 {
+      font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--navy); margin-bottom: 0.3rem;
+    }
+    .principle-body p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; }
+
+    /* ─── SECTION SHELL ─── */
+    section { padding: 5rem 2rem; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--coral); font-weight: 600; margin-bottom: 0.75rem;
+      display: flex; align-items: center; gap: 0.75rem;
+    }
+    .section-label::after { content: ''; flex: 1; height: 1px; background: var(--cream-dark); }
+    .section-heading {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      color: var(--navy); line-height: 1.2; margin-bottom: 1rem;
+    }
+    .section-sub { color: var(--text-muted); font-size: 1rem; max-width: 560px; line-height: 1.7; }
+
+    /* ─── CURRENT ISSUE ─── */
+    #edicion { background: var(--white); }
+    .issue-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .article-card {
+      background: var(--cream); border-radius: 6px;
+      padding: 2rem; border-top: 3px solid transparent;
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    }
+    .article-card:hover { border-color: var(--gold); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.07); }
+    .article-card:nth-child(1) { border-top-color: var(--coral); }
+    .article-tag {
+      font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--coral); font-weight: 600; margin-bottom: 0.75rem;
+    }
+    .article-card h3 {
+      font-family: 'Playfair Display', serif; font-size: 1.2rem;
+      color: var(--navy); line-height: 1.3; margin-bottom: 0.75rem; font-weight: 700;
+    }
+    .article-card p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.7; }
+    .article-link {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      margin-top: 1.25rem; font-size: 0.82rem; font-weight: 600;
+      color: var(--navy); text-decoration: none;
+      border-bottom: 1px solid var(--gold); padding-bottom: 1px;
+      transition: color 0.2s;
+    }
+    .article-link:hover { color: var(--coral); }
+
+    /* ─── ARCHIVE ─── */
+    #archivo { background: var(--cream); }
+    .archive-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .archive-card {
+      background: var(--white); border-radius: 6px; overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .archive-card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0,0,0,0.1); }
+    .archive-cover {
+      background: var(--navy-mid); padding: 2rem 1.5rem;
+      aspect-ratio: 4/3; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .archive-vol { font-size: 0.6rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); }
+    .archive-title {
+      font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 900;
+      color: var(--white); line-height: 1.2;
+    }
+    .archive-badge {
+      background: var(--coral); color: var(--white);
+      font-size: 0.6rem; font-weight: 700; padding: 0.2rem 0.5rem;
+      border-radius: 2px; text-transform: uppercase; letter-spacing: 0.08em;
+      display: inline-block;
+    }
+    .archive-info { padding: 1.25rem 1.5rem; }
+    .archive-info h4 { font-size: 0.85rem; font-weight: 600; color: var(--navy); margin-bottom: 0.3rem; }
+    .archive-info p { font-size: 0.78rem; color: var(--text-muted); }
+    .archive-info a {
+      display: inline-block; margin-top: 0.75rem;
+      font-size: 0.78rem; font-weight: 600; color: var(--coral); text-decoration: none;
+    }
+    .archive-info a:hover { text-decoration: underline; }
+
+    /* ─── SUBSCRIPTION ─── */
+    #suscripcion { background: var(--navy); }
+    #suscripcion .section-heading { color: var(--white); }
+    #suscripcion .section-sub { color: rgba(255,255,255,0.6); }
+    #suscripcion .section-label::after { background: rgba(255,255,255,0.1); }
+    .sub-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 4rem; align-items: center; margin-top: 3rem;
+    }
+    .sub-benefits { list-style: none; margin-top: 1.5rem; }
+    .sub-benefits li {
+      display: flex; gap: 1rem; align-items: flex-start;
+      padding: 1rem 0; border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.9rem; color: rgba(255,255,255,0.75);
+    }
+    .sub-benefits li:last-child { border-bottom: none; }
+    .sub-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 0.05rem; }
+    .sub-form {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,168,76,0.25);
+      border-radius: 8px; padding: 2.5rem;
+    }
+    .sub-form h3 {
+      font-family: 'Playfair Display', serif; font-size: 1.5rem;
+      color: var(--white); margin-bottom: 0.5rem;
+    }
+    .sub-form p { font-size: 0.85rem; color: rgba(255,255,255,0.55); margin-bottom: 1.5rem; }
+    .form-group { margin-bottom: 1rem; }
+    .form-group label {
+      display: block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em;
+      color: rgba(255,255,255,0.6); margin-bottom: 0.4rem; text-transform: uppercase;
+    }
+    .form-group input, .form-group select {
+      width: 100%; padding: 0.75rem 1rem;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 4px; color: var(--white); font-size: 0.9rem;
+      font-family: 'Inter', sans-serif;
+      transition: border-color 0.2s;
+      appearance: none;
+    }
+    .form-group input:focus, .form-group select:focus {
+      outline: none; border-color: var(--gold);
+    }
+    .form-group input::placeholder { color: rgba(255,255,255,0.3); }
+    .form-group select option { background: var(--navy); }
+    .sub-submit {
+      width: 100%; padding: 0.9rem;
+      background: var(--coral); color: var(--white);
+      border: none; border-radius: 4px; font-size: 0.95rem;
+      font-weight: 700; cursor: pointer; margin-top: 0.5rem;
+      font-family: 'Inter', sans-serif;
+      transition: background 0.2s;
+    }
+    .sub-submit:hover { background: var(--coral-dark); }
+    .sub-note { font-size: 0.72rem; color: rgba(255,255,255,0.35); margin-top: 0.75rem; text-align: center; }
+
+    /* ─── COMMUNITY ─── */
+    #comunidad { background: var(--cream-dark); }
+    .community-grid {
+      display: grid; grid-template-columns: repeat(3,1fr);
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .community-card {
+      background: var(--white); border-radius: 6px; padding: 2rem;
+      text-align: center; border-bottom: 3px solid transparent;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .community-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+    .community-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .community-card h3 {
+      font-family: 'Playfair Display', serif; font-size: 1.15rem;
+      color: var(--navy); margin-bottom: 0.5rem;
+    }
+    .community-card p { font-size: 0.83rem; color: var(--text-muted); line-height: 1.7; }
+    .community-card a {
+      display: inline-block; margin-top: 1rem; font-size: 0.82rem;
+      font-weight: 600; color: var(--coral); text-decoration: none;
+    }
+    .community-card a:hover { text-decoration: underline; }
+
+    /* ─── AUTHORS / EXPERTS ─── */
+    #expertos { background: var(--white); }
+    .experts-intro {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+    }
+    .expert-cards { display: flex; flex-direction: column; gap: 1rem; }
+    .expert-card {
+      display: flex; gap: 1rem; align-items: center;
+      background: var(--cream); border-radius: 6px; padding: 1.25rem;
+      border-left: 3px solid var(--gold);
+    }
+    .expert-avatar {
+      width: 52px; height: 52px; border-radius: 50%;
+      background: var(--navy-mid); flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif; font-size: 1.2rem;
+      color: var(--gold); font-weight: 700;
+    }
+    .expert-info h4 { font-size: 0.9rem; font-weight: 700; color: var(--navy); }
+    .expert-info p { font-size: 0.78rem; color: var(--text-muted); }
+    .expert-tag {
+      margin-left: auto; flex-shrink: 0;
+      font-size: 0.65rem; background: var(--navy); color: var(--gold);
+      padding: 0.2rem 0.6rem; border-radius: 3px; letter-spacing: 0.06em;
+    }
+    .experts-cta-box {
+      background: var(--navy); border-radius: 8px; padding: 3rem;
+    }
+    .experts-cta-box h3 {
+      font-family: 'Playfair Display', serif; font-size: 1.8rem;
+      color: var(--white); margin-bottom: 1rem; line-height: 1.2;
+    }
+    .experts-cta-box p { color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-bottom: 1.5rem; line-height: 1.7; }
+
+    /* ─── NEWSLETTER QUIZ STRIP ─── */
+    .pullquote {
+      background: var(--gold);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .pullquote blockquote {
+      max-width: 700px; margin: 0 auto;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      color: var(--navy); line-height: 1.4; font-style: italic;
+    }
+    .pullquote cite {
+      display: block; margin-top: 1rem;
+      font-family: 'Inter', sans-serif; font-size: 0.78rem;
+      font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--navy); font-style: normal; opacity: 0.65;
+    }
+
+    /* ─── FAQ ─── */
+    #faq { background: var(--cream); }
+    .faq-list { margin-top: 2.5rem; max-width: 720px; }
+    .faq-item {
+      border-bottom: 1px solid var(--cream-dark);
+    }
+    .faq-q {
+      width: 100%; background: none; border: none;
+      text-align: left; padding: 1.25rem 0;
+      font-size: 0.95rem; font-weight: 600; color: var(--navy);
+      cursor: pointer; display: flex; justify-content: space-between;
+      align-items: center; gap: 1rem; font-family: 'Inter', sans-serif;
+    }
+    .faq-arrow { flex-shrink: 0; color: var(--gold); font-size: 1rem; transition: transform 0.2s; }
+    .faq-a {
+      max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
+      font-size: 0.88rem; color: var(--text-muted); line-height: 1.7;
+    }
+    .faq-item.open .faq-a { max-height: 200px; padding-bottom: 1.25rem; }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+    /* ─── ABOUT ─── */
+    #nosotros { background: var(--white); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .stat-box {
+      background: var(--cream); border-radius: 6px; padding: 1.5rem;
+      border-top: 3px solid var(--gold);
+    }
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem; font-weight: 900; color: var(--navy);
+    }
+    .stat-label { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.25rem; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--navy);
+      border-top: 2px solid var(--gold);
+      padding: 3rem 2rem 1.5rem;
+    }
+    .footer-inner { max-width: 1100px; margin: 0 auto; }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem; margin-bottom: 2.5rem;
+    }
+    .footer-brand p { font-size: 0.82rem; color: rgba(255,255,255,0.45); margin-top: 0.75rem; line-height: 1.7; }
+    .footer-col h4 {
+      font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 1rem; font-weight: 600;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 0.5rem; }
+    .footer-col ul a {
+      font-size: 0.82rem; color: rgba(255,255,255,0.5); text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-col ul a:hover { color: var(--white); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 1.25rem;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.75rem; color: rgba(255,255,255,0.3);
+    }
+    .footer-social { display: flex; gap: 1rem; }
+    .footer-social a {
+      font-size: 0.75rem; color: rgba(255,255,255,0.4); text-decoration: none;
+      font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .footer-social a:hover { color: var(--gold); }
+
+    /* ─── RETOQUES ─── */
+    section, header { scroll-margin-top: 64px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
+    .brand { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+    .brand-logo { width: 92px; height: 48px; overflow: hidden; position: relative; flex-shrink: 0; }
+    .brand-logo img { position: absolute; height: 68px; width: auto; max-width: none; left: -16px; top: -8px; }
+    .brand-name { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; color: var(--gold); letter-spacing: 0.02em; white-space: nowrap; }
+    .hamburger { background: none; border: 0; padding: 12px 8px; }
+    .hero { padding-bottom: 0; }
+    .hero-grid { align-items: center; }
+    .hero-cover { align-self: center; padding: 0.5rem 0 3rem; }
+    .hero-cover img { display: block; width: 86%; height: auto; margin-left: auto; border-radius: 4px; box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
+    .hero-actions { align-items: center; }
+    .hero-link { color: rgba(255,255,255,0.8); font-size: 0.9rem; text-underline-offset: 4px; padding: 0.75rem 0; }
+    .hero-link:hover { color: var(--gold); }
+    .article-card { display: flex; flex-direction: column; align-items: flex-start; border-top-color: var(--coral); }
+    .article-link { margin-top: auto; }
+    .article-card p { margin-bottom: 1.25rem; }
+    .issue-actions { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: center; align-items: center; }
+    .archive-card { display: flex; flex-direction: column; }
+    .archive-thumb { display: block; position: relative; aspect-ratio: 1076 / 1520; overflow: hidden; border-bottom: 1px solid var(--cream-dark); }
+    .archive-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+    .archive-badge { align-self: flex-start; background: var(--coral-dark); margin-bottom: 0.6rem; }
+    .issue-actions .article-link { margin-top: 0; }
+    .archive-info { flex: 1; display: flex; flex-direction: column; }
+    .archive-vol { color: #7A6120; font-weight: 600; margin-bottom: 0.4rem; letter-spacing: 0.08em; }
+    .archive-info h3 { font-family: 'Playfair Display', serif; font-size: 1.05rem; line-height: 1.3; color: var(--navy); margin-bottom: 0.4rem; }
+    .archive-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: auto; }
+    .archive-info a { color: var(--coral-dark); }
+    .archive-next { background: var(--navy); justify-content: flex-end; }
+    .archive-next .archive-info { justify-content: flex-end; }
+    .archive-next .archive-links { margin-top: 0; }
+    .archive-next .archive-vol { color: var(--gold); }
+    .archive-next h3 { color: var(--white); }
+    .archive-next p { color: rgba(255,255,255,0.7); }
+    .archive-next a { color: var(--gold-light); }
+    .expert-avatar { font-size: 1rem; }
+    .expert-info h3 { font-size: 0.9rem; font-weight: 700; color: var(--navy); }
+    .sub-form .sub-submit { display: block; text-align: center; }
+    .sub-form .sub-note { color: rgba(255,255,255,0.65); margin: 1rem 0 0; }
+    .community-card { text-align: left; display: flex; flex-direction: column; align-items: flex-start; border-bottom: 0; border-top: 3px solid var(--gold); }
+    .community-card a { margin-top: auto; padding-top: 1rem; color: var(--coral-dark); }
+    .faq-item.open .faq-a { max-height: 600px; }
+    .faq-a a { color: var(--coral-dark); overflow-wrap: anywhere; }
+    .stat-box { min-width: 0; }
+    .stat-num { font-size: clamp(1.35rem, 2.6vw, 2rem); line-height: 1.3; }
+    .footer-grid { grid-template-columns: 1.6fr 1fr 1fr 1.6fr; }
+    .footer-brand p, .footer-col ul a, .footer-bottom, .footer-social a { color: rgba(255,255,255,0.68); }
+    .footer-col ul a { overflow-wrap: anywhere; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      section { padding: 3.5rem 1.25rem; }
+      nav { padding: 0 1.25rem; }
+      .hero { padding: 2rem 1.25rem 0; }
+      .hero-grid, .principles-inner, .issue-grid, .sub-grid, .experts-intro, .about-grid { grid-template-columns: minmax(0, 1fr); }
+      .hero-grid { gap: 0; }
+      .hero-text { padding-bottom: 2rem; }
+      .hero-cover { padding-bottom: 2.5rem; }
+      .hero-cover img { width: min(72%, 300px); margin: 0 auto; }
+      .masthead-meta { flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+      .principles-inner { gap: 1.5rem; }
+      .sub-grid, .experts-intro, .about-grid { gap: 2.5rem; }
+      .community-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+      .hamburger { display: flex; }
+      .nav-links { display: none; }
+      .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: var(--navy); padding: 1rem 1.25rem 1.5rem; gap: 0.25rem; border-top: 1px solid rgba(201,168,76,0.2); box-shadow: 0 16px 30px rgba(0,0,0,0.3); }
+      .nav-links.open a { display: block; padding: 0.75rem 0.5rem !important; font-size: 1rem; }
+      .nav-links.open .nav-cta { text-align: center; margin-top: 0.5rem; }
+    }
+    @media (max-width: 600px) {
+      .archive-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+      .archive-card { flex-direction: row; }
+      .archive-thumb { width: 38%; flex-shrink: 0; align-self: flex-start; border-bottom: 0; }
+      .archive-info { padding: 1rem; min-width: 0; }
+      .community-grid, .footer-grid { grid-template-columns: minmax(0, 1fr); }
+      .about-stats { gap: 1rem; }
+      .stat-box { padding: 1.1rem; }
+      .experts-cta-box { padding: 2rem 1.5rem; }
+      .sub-form { padding: 1.75rem 1.25rem; }
+      .hero-actions a:not(.hero-link) { width: 100%; justify-content: center; text-align: center; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; gap: 1rem; }
+      .footer-social { flex-wrap: wrap; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+    .lang-switch { display: block; white-space: nowrap; }
+    .nav-links .lang-switch a { display: inline; font-weight: 600; }
+    .nav-links .lang-switch span { color: rgba(255,255,255,0.55); margin: 0 0.45rem; }
+    @media (max-width: 1024px) { .nav-links .lang-switch { padding: 0.75rem 0; } }
+    .nav-links .lang-switch [aria-current] { text-decoration: underline; text-underline-offset: 4px; }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a class="brand" href="#inicio" aria-label="AYP Impact Review, home">
+    <span class="brand-logo"><img src="../logoir.png" alt=""/></span>
+    <span class="brand-name">Impact Review</span>
+  </a>
+  <ul class="nav-links" id="menu">
+    <li><a href="#edicion">Current Issue</a></li>
+    <li><a href="#archivo">Archive</a></li>
+    <li><a href="#expertos">Experts</a></li>
+    <li><a href="#comunidad">Community</a></li>
+    <li><a href="#nosotros">About Us</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li class="lang-switch"><a href="../" lang="es" hreflang="es" aria-label="Español">ES</a><span aria-hidden="true">|</span><a href="#inicio" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></li>
+    <li><a href="#suscripcion" class="nav-cta">Subscribe</a></li>
+  </ul>
+  <button class="hamburger" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── HERO ── -->
+<header class="hero" id="inicio">
+  <div class="hero-inner">
+    <hr class="masthead-rule"/>
+    <div class="masthead-meta">
+      <span>Vol. 1 — No. 3 · Q4 2026</span>
+      <span>Quarterly Digital Magazine</span>
+      <span>Applied Education for Entrepreneurs</span>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="hero-eyebrow">AYP Business School</p>
+        <h1>Knowledge<br/>that <em>turns</em><br/>into action</h1>
+        <p class="hero-tagline">The digital magazine of practical education for Latin American professionals and entrepreneurs. Every article is a living record of what we learn with real experts.</p>
+        <div class="hero-actions">
+          <a href="AYP_Impact_Review_N3_EN.pdf" class="btn-primary">Download the Current Issue</a>
+          <a href="reader-n3.html" class="btn-secondary">Read online</a>
+          <a href="#suscripcion" class="hero-link">Subscribe for free →</a>
+        </div>
+      </div>
+      <div class="hero-cover">
+       <img src="portada-vol1-n3.jpg"
+     alt="Cover of AYP Impact Review Vol. 1, No. 3 – Mobile Cinema and Decolonial Pedagogy, AI and Instructional Design"
+     width="1076" height="1520"/>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ── PRINCIPLES ── -->
+<div class="principles">
+  <div class="principles-inner">
+    <div class="principle">
+      <div class="principle-num">01</div>
+      <div class="principle-body">
+        <h3>Preparation</h3>
+        <p>Before you act, you learn. Learning that is never applied serves no purpose.</p>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="principle-num">02</div>
+      <div class="principle-body">
+        <h3>Action</h3>
+        <p>Every article closes with a concrete roadmap: real steps you can take today.</p>
+      </div>
+    </div>
+    <div class="principle">
+      <div class="principle-num">03</div>
+      <div class="principle-body">
+        <h3>Long-Term Vision</h3>
+        <p>Real growth does not come from shortcuts, but from decisions sustained over time.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── EDICIÓN ACTUAL ── -->
+<section id="edicion">
+  <div class="section-inner">
+    <p class="section-label">Current Issue</p>
+    <h2 class="section-heading">Vol. 1, No. 3 — Mobile Cinema, Decolonial Pedagogy and AI in Education</h2>
+    <p class="section-sub">Real stories. Ideas that inspire. Impact that shapes the future. Three works on screens that build community.</p>
+    <div class="issue-grid">
+      <div class="article-card">
+        <div class="article-tag">Culture and Community</div>
+        <h3>Mobile Cinema, Decolonial Pedagogy and Community Sociocultural Development</h3>
+        <p>A theoretical framework for understanding mobile cinema as a sociocultural device, and not as a mere exhibition technique. Special contribution by Ibrain Ramos Marín and Ariel Rodríguez Gómez.</p>
+        <a href="AYP_Impact_Review_N3_EN.pdf#page=5" class="article-link">Read article →</a>
+      </div>
+      <div class="article-card">
+        <div class="article-tag">AI and Education</div>
+        <h3>AI and Digital Resources for Instructional Design</h3>
+        <p>How to create educational videos with the support of AI and move from concept to prototype with the SAM model. With Verónica Rodríguez and María Liz Martínez Insfrán.</p>
+        <a href="AYP_Impact_Review_N3_EN.pdf#page=10" class="article-link">Read article →</a>
+      </div>
+      <div class="article-card">
+        <div class="article-tag">Research</div>
+        <h3>Mobile Cinema as a Pedagogical and Decolonizing Device</h3>
+        <p>An interactive, participatory strategy for La Pedrera, a rural community in Bayamo, Cuba. Special contribution by Ibrain Ramos Marín and Ariel Rodríguez Gómez.</p>
+        <a href="AYP_Impact_Review_N3_EN.pdf#page=15" class="article-link">Read article →</a>
+      </div>
+    </div>
+    <div class="issue-actions">
+      <a href="AYP_Impact_Review_N3_EN.pdf" class="btn-primary">Download the Full PDF — Free</a>
+      <a href="reader-n3.html" class="article-link">Read the magazine online →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── PULLQUOTE ── -->
+<div class="pullquote">
+  <blockquote>
+    "The magazine connects speakers with communities that want to grow. And it does so in Spanish, from Latin America and the United States to the world."
+    <cite>— Research and Development Department, Aprende y Prospera</cite>
+  </blockquote>
+</div>
+
+<!-- ── ARCHIVO ── -->
+<section id="archivo">
+  <div class="section-inner">
+    <p class="section-label">Issue Library</p>
+    <h2 class="section-heading">All Issues</h2>
+    <p class="section-sub">Our entire archive, available as a free download. Knowledge that does not expire. No. 3 is in English; No. 1 and No. 2 are in Spanish.</p>
+    <div class="archive-grid">
+      <div class="archive-card">
+        <a class="archive-thumb" href="AYP_Impact_Review_N3_EN.pdf"><img src="mini-n3.jpg" alt="Cover, Vol. 1 · No. 3 · Q4 2026" loading="lazy"/></a>
+        <div class="archive-info">
+          <span class="archive-badge">Current Issue</span>
+          <div class="archive-vol">Vol. 1 · No. 3 · Q4 2026</div>
+          <h3>Mobile Cinema, Decolonial Pedagogy and AI in Education</h3>
+          <p>3 articles · 21 pages</p>
+          <div class="archive-links"><a href="AYP_Impact_Review_N3_EN.pdf">Download PDF</a><a href="reader-n3.html">Read online</a></div>
+        </div>
+      </div>
+      <div class="archive-card">
+        <a class="archive-thumb" href="../AYP_Impact_Review_N2.pdf"><img src="../mini-n2.jpg" alt="Cover, Vol. 1 · No. 2 · Second Half of 2026" loading="lazy"/></a>
+        <div class="archive-info">
+          <div class="archive-vol">Vol. 1 · No. 2 · Second Half of 2026</div>
+          <h3>Training, AI in Health, Marketing and Management</h3>
+          <p>4 articles · 26 pages</p>
+          <div class="archive-links"><a href="../AYP_Impact_Review_N2.pdf">Download PDF (Spanish)</a><a href="../lector-n2.html">Read online</a></div>
+        </div>
+      </div>
+      <div class="archive-card">
+        <a class="archive-thumb" href="../Impact-Review-1.pdf"><img src="../mini-n1.jpg" alt="Cover, Vol. 1 · No. 1 · 2026" loading="lazy"/></a>
+        <div class="archive-info">
+          <div class="archive-vol">Vol. 1 · No. 1 · 2026</div>
+          <h3>Talent, AI and Finance</h3>
+          <p>3 articles · 21 pages</p>
+          <div class="archive-links"><a href="../Impact-Review-1.pdf">Download PDF (Spanish)</a></div>
+        </div>
+      </div>
+      <div class="archive-card archive-next">
+        <div class="archive-info">
+          <div class="archive-vol">Next issue · March 2027</div>
+          <h3>Agile entrepreneurship with sustainable impact, agility and AI</h3>
+          <p>Subscribe to be notified when it is published.</p>
+          <div class="archive-links"><a href="#suscripcion">Notify me</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERTOS ── -->
+<section id="expertos">
+  <div class="section-inner">
+    <p class="section-label">The Experts Behind the Content</p>
+    <div class="experts-intro">
+      <div>
+        <h2 class="section-heading">Real experience,<br/>not empty theory</h2>
+        <p class="section-sub" style="margin-bottom:2rem;">Every article grows out of a session with professionals who live what they teach. No advice without a track record to back it up.</p>
+        <div class="expert-cards">
+          <div class="expert-card">
+            <div class="expert-avatar" aria-hidden="true">IR</div>
+            <div class="expert-info">
+              <h3>Ibrain Ramos Marín</h3>
+              <p>Director of the Provincial Film Center in Granma · Cuba</p>
+            </div>
+            <span class="expert-tag">No. 3</span>
+          </div>
+          <div class="expert-card">
+            <div class="expert-avatar" aria-hidden="true">AR</div>
+            <div class="expert-info">
+              <h3>Ariel Rodríguez Gómez</h3>
+              <p>Doctor of Sociological Sciences · Provincial Center for Professional Development in Culture, Granma · Cuba</p>
+            </div>
+            <span class="expert-tag">No. 3</span>
+          </div>
+          <div class="expert-card">
+            <div class="expert-avatar" aria-hidden="true">VR</div>
+            <div class="expert-info">
+              <h3>Verónica Rodríguez</h3>
+              <p>University lecturer and instructional designer · Venezuela</p>
+            </div>
+            <span class="expert-tag">No. 3</span>
+          </div>
+          <div class="expert-card">
+            <div class="expert-avatar" aria-hidden="true">MM</div>
+            <div class="expert-info">
+              <h3>María Liz Martínez Insfrán</h3>
+              <p>Head of Educational Innovation, Ministry of Education and Sciences · Paraguay</p>
+            </div>
+            <span class="expert-tag">No. 3</span>
+          </div>
+        </div>
+      </div>
+      <div class="experts-cta-box">
+        <h3>Are you an expert in your field?</h3>
+        <p>AYP Impact Review is looking for Latino professionals with real experience who want to share their knowledge with a growing community.</p>
+        <p style="margin-bottom:1.5rem; color:rgba(255,255,255,0.6); font-size:0.88rem;">We publish quarterly. The process is simple: one session, one article, one impact.</p>
+        <a href="mailto:investigacion@aprendeyprospera.org?cc=rcelaya@aprendeyprospera.org&amp;subject=I%20want%20to%20be%20a%20speaker%20in%20AYP%20Impact%20Review" class="btn-primary">I want to be a speaker →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SUSCRIPCION ── -->
+<section id="suscripcion">
+  <div class="section-inner">
+    <div class="sub-grid">
+      <div>
+        <p class="section-label" style="color:var(--gold);">Free Subscription</p>
+        <h2 class="section-heading">Get every issue<br/>in your inbox</h2>
+        <p class="section-sub">No cost. No spam. Just applied knowledge, four times a year, sent directly to you.</p>
+        <ul class="sub-benefits">
+          <li><div><strong style="color:var(--white);">Immediate PDF download</strong><br/>Every issue in a professional format, ready to read and share.</div></li>
+          <li><div><strong style="color:var(--white);">Early notice</strong><br/>Be the first to know when a new issue comes out.</div></li>
+          <li><div><strong style="color:var(--white);">Access to live sessions</strong><br/>Exclusive invitations to sessions with the experts from each issue.</div></li>
+          <li><div><strong style="color:var(--white);">Aprende y Prospera community</strong><br/>Access to the community's network of professionals and entrepreneurs.</div></li>
+        </ul>
+      </div>
+      <div class="sub-form">
+        <h3>Join now</h3>
+        <p>It is free and always will be. Fill out the Aprende y Prospera form and we will let you know about every new issue.</p>
+        <a class="btn-primary sub-submit" href="https://8664065e.sibforms.com/serve/MUIFAKSFh9o9mRnR3yELMc2qykSKq_gzWDTWXiDLhjth4D7y-1P6YwcR5sXWdLPED7hBjwd-ot3IagC7DMCCv9JtHUNi7vZnzjZFE_nSTsvOWiqr9WHSG_E7cokD_O816F6woPP9PpZ4D_xyeD_hyceP5nZ79t3wCUG-Vi-1oGiHTNOrFto3w_pQzmaP86LMcNl0SOB5ga0g0Q3P_A==" target="_blank" rel="noopener">Subscribe for free →</a>
+        <p class="sub-note">Opens in a new tab. The form is in Spanish. By subscribing, you agree to receive the magazine and communications from Aprende y Prospera. You can unsubscribe at any time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── COMUNIDAD ── -->
+<section id="comunidad">
+  <div class="section-inner">
+    <p class="section-label">Beyond the magazine</p>
+    <h2 class="section-heading">The Aprende y Prospera community</h2>
+    <p class="section-sub">Impact Review is a gateway to an ecosystem of continuous learning. Choose how you want to keep growing.</p>
+    <div class="community-grid">
+      <div class="community-card">
+        <h3>Expert Sessions</h3>
+        <p>Join our VIRTUAL FORUMS live and learn from international experts. Ask your questions directly to those who have the experience.</p>
+        <a href="mailto:info@aprendeyprospera.org?subject=Expert%20sessions">Ask about upcoming sessions →</a>
+      </div>
+      <div class="community-card">
+        <h3>Member Network</h3>
+        <p>Connect with other entrepreneurs and professionals in the United States and Latin America. Share challenges, look for collaborators and find mentors.</p>
+        <a href="mailto:info@aprendeyprospera.org?subject=Member%20network">Join the network →</a>
+      </div>
+      <div class="community-card">
+        <h3>Speakers Club</h3>
+        <p>Exchange ideas with experts from around the world and take part in speaking opportunities at virtual and in-person events in Latin America and the United States.</p>
+        <a href="mailto:info@aprendeyprospera.org?subject=Speakers%20Club">Join the club →</a>
+      </div>
+      <div class="community-card">
+        <h3>Become a sponsor</h3>
+        <p>Be part of the change and support our community's initiatives by making a donation or sponsoring a student. Together we can transform people's lives and their communities.</p>
+        <a href="https://www.paypal.com/ncp/payment/AY6MTS8NQ4TKE" target="_blank" rel="noopener">I want to contribute →</a>
+      </div>
+       <div class="community-card">
+        <h3>Talent Bank</h3>
+        <p>Meet our talented graduates and open the door to a job opportunity for them. If you are part of a company or organization, connect with professionals prepared to make an impact.</p>
+        <a href="https://bancodetalento-ayp.softr.app/empresas" target="_blank" rel="noopener">Share opportunities →</a>
+      </div>
+      <div class="community-card">
+        <h3>AYP Business School</h3>
+        <p>The magazine is the written gateway to a broader learning ecosystem focused on education and empowerment for employment and entrepreneurship. Discover the educational programs of Aprende y Prospera.</p>
+        <a href="https://aprendeyprospera.org" target="_blank" rel="noopener">Explore programs →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section id="faq">
+  <div class="section-inner">
+    <p class="section-label">Frequently Asked Questions</p>
+    <h2 class="section-heading">Everything you need to know</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+          Does the magazine cost anything?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">No. Impact Review is completely free. You can read it online or download the PDF without registering, and subscribe with your email address to hear about each new issue.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+          How often is it published?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">The magazine is quarterly: we publish four issues a year. This allows us to prepare high-quality content, with in-depth sessions with real experts and a rigorous editorial process.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+          Can I share the magazine with my team or community?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">Please do! The magazine is designed to be shared. You may freely distribute the PDF within your organization, with your team or across your professional network. We only ask that you credit the authors and not use it for commercial purposes without authorization.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+          How can I propose a topic or become a speaker?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">If you have experience in an area relevant to Latino entrepreneurs and professionals around the world, you can apply to be a speaker. Write to <a href="mailto:investigacion@aprendeyprospera.org?cc=rcelaya@aprendeyprospera.org">investigacion@aprendeyprospera.org</a>, copying the director (<a href="mailto:rcelaya@aprendeyprospera.org">rcelaya@aprendeyprospera.org</a>), with a brief description of your background and the topic you would cover.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+          Can I read past issues?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">Yes. All published issues are available in our Archive section as free downloads. You do not need to register to access past issues, although we recommend subscribing so you do not miss the next ones.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
+          Are you on social media?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">Yes. You can follow us on LinkedIn, Instagram and YouTube as Aprende y Prospera LatAm, where we share article excerpts, early access to expert sessions and additional content from the community.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── NOSOTROS ── -->
+<section id="nosotros">
+  <div class="section-inner">
+    <p class="section-label">Who We Are</p>
+    <div class="about-grid">
+      <div>
+        <h2 class="section-heading">Born from shared<br/>learning</h2>
+        <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.8; margin-bottom:1.25rem;">
+          Aprende y Prospera – Impact Review was born as the written record of collective learning: each issue summarizes sessions with real experts who live the topics they teach.
+        </p>
+        <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.8; margin-bottom:1.25rem;">
+          No theory without examples, and no advice without a track record to back it up. We are a magazine born in Spanish and now also published in English, from Latin America and for Latin America.
+        </p>
+        <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.8;">
+          Backed by the <strong style="color:var(--navy);">Research and Development Department of Aprende y Prospera</strong>, the magazine is part of a broader educational ecosystem that connects speakers with communities that want to grow.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-box">
+          <div class="stat-num">4×</div>
+          <div class="stat-label">Issues per year, with editorial rigor in every one</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Free — always accessible to anyone who wants to grow</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">ES | EN</div>
+          <div class="stat-label">Made by Latinos around the world</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">PDF</div>
+          <div class="stat-label">Downloadable digital format, easy to share</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand" style="margin-bottom:0.75rem;">
+          <span class="eyebrow">Aprende y Prospera</span>
+          <span class="title" style="font-size:1.2rem;">AYP Impact Review</span>
+        </div>
+        <p>The digital magazine of practical education for Latino professionals and entrepreneurs around the world. Applied knowledge born from experience.</p>
+      </div>
+      <div class="footer-col">
+        <h4>The Magazine</h4>
+        <ul>
+          <li><a href="#edicion">Current Issue</a></li>
+          <li><a href="#archivo">Issue Archive</a></li>
+          <li><a href="#expertos">Our Experts</a></li>
+          <li><a href="#nosotros">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="#suscripcion">Subscribe for Free</a></li>
+          <li><a href="#comunidad">Live Sessions</a></li>
+          <li><a href="#comunidad">Member Forum</a></li>
+          <li><a href="#comunidad">AYP Business School</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:investigacion@aprendeyprospera.org">investigacion@aprendeyprospera.org</a></li>
+          <li><a href="mailto:rcelaya@aprendeyprospera.org">Director: rcelaya@aprendeyprospera.org</a></li>
+          <li><a href="#expertos">Become a Speaker</a></li>
+          <li><a href="#faq">Frequently Asked Questions</a></li>
+          <li><a href="https://aprendeyprospera.org/en/institutional.html#privacidad" target="_blank" rel="noopener">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Aprende y Prospera · AYP Business School · All rights reserved</span>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/company/aprende-y-prospera-latam">LinkedIn</a>
+        <a href="https://www.instagram.com/aprendeyprospera.latam/">Instagram</a>
+        <a href="https://www.facebook.com/Aprende.y.Prospera.Latinoamerica/">Facebook</a>
+        <a href="https://www.youtube.com/@aprendeyprosperalatam3778">YouTube</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const menu = document.getElementById('menu');
+  const burger = document.querySelector('.hamburger');
+  function toggleMenu(force) {
+    const open = menu.classList.toggle('open', force);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  menu.addEventListener('click', e => { if (e.target.closest('a')) toggleMenu(false); });
+
+  // FAQ accordion
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => { el.classList.remove('open'); el.querySelector('.faq-q').setAttribute('aria-expanded', 'false'); });
+    if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+  }
+
+  // Smooth nav highlight on scroll
+  const sections = document.querySelectorAll('section[id], header');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => a.style.color = '');
+        const id = entry.target.id;
+        const link = document.querySelector(`.nav-links a[href="#${id}"]`);
+        if (link) link.style.color = 'var(--gold)';
+      }
+    });
+  }, { threshold: 0.3 });
+  sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
